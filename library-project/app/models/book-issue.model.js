@@ -1,12 +1,12 @@
 module.exports = (sequelize, Sequelize) => {
-  const IssueList = sequelize.define("issuelist", {
-    copyId: {
+  const BookIssue = sequelize.define("bookissue", {
+    readerId: {
       type: Sequelize.INTEGER
     },
-    issueId: {
+    copyId: {
       type: Sequelize.INTEGER
     }
   });
 
-  return IssueList;
+  return BookIssue;
 };
