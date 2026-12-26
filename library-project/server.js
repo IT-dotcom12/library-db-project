@@ -30,6 +30,13 @@ require("dotenv").config();
 
 // set port, listen for requests
 const PORT = process.env.PORT || 8080;
+require("./routes/library-group.routes.js")(app);
+require("./routes/book.routes.js")(app);
+require("./routes/reader.routes.js")(app);
+require("./routes/book-issue.routes.js")(app);
+require("./routes/issue-list.routes.js")(app);
+require("./routes/book-copy.routes.js")(app);
+require("./routes/fine.routes.js")(app);
 app.listen(PORT, () => {
 console.log(`Server is running on port ${PORT}.`);
 });
