@@ -16,8 +16,9 @@ idle: dbConfig.pool.idle
 const db = {};
 db.Sequelize = Sequelize;
 db.sequelize = sequelize;
-db.tutorials = require("./tutorial.model.js")(sequelize, Sequelize);
-db.goodGroup = require("./goods-group.model.js")(sequelize, Sequelize);
+db.tutorials = require("./tutorial.model.js")(sequelize, Sequelize)
+db.libraryGroup= require("./library-group.model.js")(sequelize, Sequelize)
+db.pricelistd = require("./pricelist.model.js")(sequelize, Sequelize)
 
 require('./references.model.js')(db)
 
